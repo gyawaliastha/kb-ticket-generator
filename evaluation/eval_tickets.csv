@@ -1,0 +1,201 @@
+title,description,category,troubleshooting_notes,resolution,expected
+VPN authentication failure #115,Cannot connect to the VPN gateway (case 115),network,Checked account status,Re-imported the current VPN profile,valid
+Outlook password prompts #76,Outlook asks for credentials repeatedly (case 76),email,Checked account status,Cleared cached credentials and signed in again,valid
+Shared drive access denied #88,Access denied on the team folder (case 88),access,Checked account status,Added the user to the folder security group,valid
+Printer offline #112,Floor printer shows offline (case 112),hardware,Checked account status,Restarted the print spooler and re-added the printer,valid
+Shared drive access denied #86,Access denied on the team folder (case 86),access,Checked account status,Added the user to the folder security group,valid
+Shared drive access denied #92,Access denied on the team folder (case 92),access,Checked account status,Added the user to the folder security group,valid
+MFA prompt not received #10018,   ,account,Checked account status,Re-registered the authenticator app,missing
+Printer offline #10006,Floor printer shows offline (case 10006),,Checked account status,Restarted the print spooler and re-added the printer,missing
+Shared drive access denied #98,Access denied on the team folder (case 98),access,Checked account status,Added the user to the folder security group,valid
+Outlook password prompts #100,Outlook asks for credentials repeatedly (case 100),email,Checked account status,Cleared cached credentials and signed in again,valid
+   ,No MFA push notification on phone (case 10010),account,Checked account status,Re-registered the authenticator app,missing
+VPN authentication failure #18,Cannot connect to the VPN gateway (case 18),network,Checked account status,Re-imported the current VPN profile,valid
+VPN authentication failure #71,Cannot connect to the VPN gateway (case 71),network,Checked account status,Re-imported the current VPN profile,valid
+Printer offline #137,Floor printer shows offline (case 137),hardware,Checked account status,Restarted the print spooler and re-added the printer,valid
+MFA prompt not received #74,No MFA push notification on phone (case 74),account,Checked account status,Re-registered the authenticator app,valid
+Outlook password prompts #3,Outlook asks for credentials repeatedly (case 3),email,Checked account status,Cleared cached credentials and signed in again,valid
+MFA prompt not received #21,No MFA push notification on phone (case 21),account,Checked account status,Re-registered the authenticator app,valid
+MFA prompt not received #41,No MFA push notification on phone (case 41),account,Checked account status,Re-registered the authenticator app,valid
+VPN authentication failure #10015,Cannot connect to the VPN gateway (case 10015),,Checked account status,Re-imported the current VPN profile,missing
+Printer offline #29,Floor printer shows offline (case 29),hardware,Checked account status,Restarted the print spooler and re-added the printer,valid
+Shared drive access denied #139,Access denied on the team folder (case 139),access,Checked account status,Added the user to the folder security group,valid
+Printer offline #24,Floor printer shows offline (case 24),hardware,Checked account status,Restarted the print spooler and re-added the printer,valid
+MFA prompt not received #53,No MFA push notification on phone (case 53),account,Checked account status,Re-registered the authenticator app,valid
+Shared drive access denied #126,Access denied on the team folder (case 126),access,Checked account status,Added the user to the folder security group,valid
+MFA prompt not received #10005,,account,Checked account status,Re-registered the authenticator app,missing
+MFA prompt not received #25,No MFA push notification on phone (case 25),account,Checked account status,Re-registered the authenticator app,valid
+Shared drive access denied #131,Access denied on the team folder (case 131),access,Checked account status,Added the user to the folder security group,valid
+Shared drive access denied #144,Access denied on the team folder (case 144),access,Checked account status,Added the user to the folder security group,valid
+MFA prompt not received #51,No MFA push notification on phone (case 51),account,Checked account status,Re-registered the authenticator app,valid
+VPN authentication failure #89,Cannot connect to the VPN gateway (case 89),network,Checked account status,Re-imported the current VPN profile,valid
+,Outlook asks for credentials repeatedly (case 10011),email,Checked account status,Cleared cached credentials and signed in again,missing
+Printer offline #10009,Floor printer shows offline (case 10009),hardware,Checked account status,   ,missing
+VPN authentication failure #114,Cannot connect to the VPN gateway (case 114),network,Checked account status,Re-imported the current VPN profile,valid
+Outlook password prompts #10025,   ,email,Checked account status,Cleared cached credentials and signed in again,missing
+   ,Cannot connect to the VPN gateway (case 10004),network,Checked account status,Re-imported the current VPN profile,missing
+Printer offline #94,Floor printer shows offline (case 94),hardware,Checked account status,Restarted the print spooler and re-added the printer,valid
+Printer offline #22,Floor printer shows offline (case 22),hardware,Checked account status,Restarted the print spooler and re-added the printer,valid
+VPN authentication failure #113,Cannot connect to the VPN gateway (case 113),network,Checked account status,Re-imported the current VPN profile,valid
+VPN authentication failure #46,Cannot connect to the VPN gateway (case 46),network,Checked account status,Re-imported the current VPN profile,valid
+Outlook password prompts #81,Outlook asks for credentials repeatedly (case 81),email,Checked account status,Cleared cached credentials and signed in again,valid
+VPN authentication failure #59,Cannot connect to the VPN gateway (case 59),network,Checked account status,Re-imported the current VPN profile,valid
+,Floor printer shows offline (case 10027),hardware,Checked account status,Restarted the print spooler and re-added the printer,missing
+MFA prompt not received #10008,No MFA push notification on phone (case 10008),,Checked account status,Re-registered the authenticator app,missing
+MFA prompt not received #49,No MFA push notification on phone (case 49),account,Checked account status,Re-registered the authenticator app,valid
+Outlook password prompts #110,Outlook asks for credentials repeatedly (case 110),email,Checked account status,Cleared cached credentials and signed in again,valid
+Printer offline #37,Floor printer shows offline (case 37),hardware,Checked account status,Restarted the print spooler and re-added the printer,valid
+Outlook password prompts #23,Outlook asks for credentials repeatedly (case 23),email,Checked account status,Cleared cached credentials and signed in again,valid
+Shared drive access denied #2,Access denied on the team folder (case 2),access,Checked account status,Added the user to the folder security group,valid
+VPN authentication failure #129,Cannot connect to the VPN gateway (case 129),network,Checked account status,Re-imported the current VPN profile,valid
+MFA prompt not received #111,No MFA push notification on phone (case 111),account,Checked account status,Re-registered the authenticator app,valid
+Printer offline #105,Floor printer shows offline (case 105),hardware,Checked account status,Restarted the print spooler and re-added the printer,valid
+Outlook password prompts #4,Outlook asks for credentials repeatedly (case 4),email,Checked account status,Cleared cached credentials and signed in again,valid
+MFA prompt not received #7,No MFA push notification on phone (case 7),account,Checked account status,Re-registered the authenticator app,valid
+Shared drive access denied #65,Access denied on the team folder (case 65),access,Checked account status,Added the user to the folder security group,valid
+Outlook password prompts #57,Outlook asks for credentials repeatedly (case 57),email,Checked account status,Cleared cached credentials and signed in again,valid
+Outlook password prompts #109,Outlook asks for credentials repeatedly (case 109),email,Checked account status,Cleared cached credentials and signed in again,valid
+MFA prompt not received #45,No MFA push notification on phone (case 45),account,Checked account status,Re-registered the authenticator app,valid
+Outlook password prompts #93,Outlook asks for credentials repeatedly (case 93),email,Checked account status,Cleared cached credentials and signed in again,valid
+Outlook password prompts #28,Outlook asks for credentials repeatedly (case 28),email,Checked account status,Cleared cached credentials and signed in again,valid
+VPN authentication failure #10023,Cannot connect to the VPN gateway (case 10023),   ,Checked account status,Re-imported the current VPN profile,missing
+Outlook password prompts #147,Outlook asks for credentials repeatedly (case 147),email,Checked account status,Cleared cached credentials and signed in again,valid
+Outlook password prompts #136,Outlook asks for credentials repeatedly (case 136),email,Checked account status,Cleared cached credentials and signed in again,valid
+VPN authentication failure #120,Cannot connect to the VPN gateway (case 120),network,Checked account status,Re-imported the current VPN profile,valid
+MFA prompt not received #106,No MFA push notification on phone (case 106),account,Checked account status,Re-registered the authenticator app,valid
+Shared drive access denied #10021,Access denied on the team folder (case 10021),access,Checked account status,   ,missing
+Printer offline #10019,   ,hardware,Checked account status,Restarted the print spooler and re-added the printer,missing
+Outlook password prompts #5,Outlook asks for credentials repeatedly (case 5),email,Checked account status,Cleared cached credentials and signed in again,valid
+VPN authentication failure #35,Cannot connect to the VPN gateway (case 35),network,Checked account status,Re-imported the current VPN profile,valid
+VPN authentication failure #10024,,network,Checked account status,Re-imported the current VPN profile,missing
+VPN authentication failure #11,Cannot connect to the VPN gateway (case 11),network,Checked account status,Re-imported the current VPN profile,valid
+VPN authentication failure #6,Cannot connect to the VPN gateway (case 6),network,Checked account status,Re-imported the current VPN profile,valid
+Outlook password prompts #32,Outlook asks for credentials repeatedly (case 32),email,Checked account status,Cleared cached credentials and signed in again,valid
+Printer offline #62,Floor printer shows offline (case 62),hardware,Checked account status,Restarted the print spooler and re-added the printer,valid
+VPN authentication failure #10014,,network,Checked account status,Re-imported the current VPN profile,missing
+MFA prompt not received #91,No MFA push notification on phone (case 91),account,Checked account status,Re-registered the authenticator app,valid
+Printer offline #95,Floor printer shows offline (case 95),hardware,Checked account status,Restarted the print spooler and re-added the printer,valid
+VPN authentication failure #43,Cannot connect to the VPN gateway (case 43),network,Checked account status,Re-imported the current VPN profile,valid
+Shared drive access denied #26,Access denied on the team folder (case 26),access,Checked account status,Added the user to the folder security group,valid
+Printer offline #77,Floor printer shows offline (case 77),hardware,Checked account status,Restarted the print spooler and re-added the printer,valid
+MFA prompt not received #101,No MFA push notification on phone (case 101),account,Checked account status,Re-registered the authenticator app,valid
+Shared drive access denied #34,Access denied on the team folder (case 34),access,Checked account status,Added the user to the folder security group,valid
+MFA prompt not received #19,No MFA push notification on phone (case 19),account,Checked account status,Re-registered the authenticator app,valid
+VPN authentication failure #10020,Cannot connect to the VPN gateway (case 10020),network,Checked account status,,missing
+Printer offline #87,Floor printer shows offline (case 87),hardware,Checked account status,Restarted the print spooler and re-added the printer,valid
+MFA prompt not received #145,No MFA push notification on phone (case 145),account,Checked account status,Re-registered the authenticator app,valid
+VPN authentication failure #133,Cannot connect to the VPN gateway (case 133),network,Checked account status,Re-imported the current VPN profile,valid
+MFA prompt not received #140,No MFA push notification on phone (case 140),account,Checked account status,Re-registered the authenticator app,valid
+VPN authentication failure #13,Cannot connect to the VPN gateway (case 13),network,Checked account status,Re-imported the current VPN profile,valid
+Outlook password prompts #84,Outlook asks for credentials repeatedly (case 84),email,Checked account status,Cleared cached credentials and signed in again,valid
+MFA prompt not received #119,No MFA push notification on phone (case 119),account,Checked account status,Re-registered the authenticator app,valid
+Shared drive access denied #70,Access denied on the team folder (case 70),access,Checked account status,Added the user to the folder security group,valid
+Shared drive access denied #10012,,access,Checked account status,Added the user to the folder security group,missing
+VPN authentication failure #10016,Cannot connect to the VPN gateway (case 10016),,Checked account status,Re-imported the current VPN profile,missing
+MFA prompt not received #127,No MFA push notification on phone (case 127),account,Checked account status,Re-registered the authenticator app,valid
+VPN authentication failure #83,Cannot connect to the VPN gateway (case 83),network,Checked account status,Re-imported the current VPN profile,valid
+Printer offline #78,Floor printer shows offline (case 78),hardware,Checked account status,Restarted the print spooler and re-added the printer,valid
+Outlook password prompts #10000,Outlook asks for credentials repeatedly (case 10000),,Checked account status,Cleared cached credentials and signed in again,missing
+Outlook password prompts #90,Outlook asks for credentials repeatedly (case 90),email,Checked account status,Cleared cached credentials and signed in again,valid
+Outlook password prompts #69,Outlook asks for credentials repeatedly (case 69),email,Checked account status,Cleared cached credentials and signed in again,valid
+VPN authentication failure #56,Cannot connect to the VPN gateway (case 56),network,Checked account status,Re-imported the current VPN profile,valid
+Shared drive access denied #134,Access denied on the team folder (case 134),access,Checked account status,Added the user to the folder security group,valid
+VPN authentication failure #36,Cannot connect to the VPN gateway (case 36),network,Checked account status,Re-imported the current VPN profile,valid
+,No MFA push notification on phone (case 10013),account,Checked account status,Re-registered the authenticator app,missing
+Shared drive access denied #31,Access denied on the team folder (case 31),access,Checked account status,Added the user to the folder security group,valid
+VPN authentication failure #8,Cannot connect to the VPN gateway (case 8),network,Checked account status,Re-imported the current VPN profile,valid
+Printer offline #44,Floor printer shows offline (case 44),hardware,Checked account status,Restarted the print spooler and re-added the printer,valid
+MFA prompt not received #125,No MFA push notification on phone (case 125),account,Checked account status,Re-registered the authenticator app,valid
+Outlook password prompts #33,Outlook asks for credentials repeatedly (case 33),email,Checked account status,Cleared cached credentials and signed in again,valid
+Printer offline #64,Floor printer shows offline (case 64),hardware,Checked account status,Restarted the print spooler and re-added the printer,valid
+VPN authentication failure #27,Cannot connect to the VPN gateway (case 27),network,Checked account status,Re-imported the current VPN profile,valid
+Shared drive access denied #68,Access denied on the team folder (case 68),access,Checked account status,Added the user to the folder security group,valid
+Outlook password prompts #117,Outlook asks for credentials repeatedly (case 117),email,Checked account status,Cleared cached credentials and signed in again,valid
+,Floor printer shows offline (case 10001),hardware,Checked account status,Restarted the print spooler and re-added the printer,missing
+MFA prompt not received #72,No MFA push notification on phone (case 72),account,Checked account status,Re-registered the authenticator app,valid
+Shared drive access denied #79,Access denied on the team folder (case 79),access,Checked account status,Added the user to the folder security group,valid
+Printer offline #121,Floor printer shows offline (case 121),hardware,Checked account status,Restarted the print spooler and re-added the printer,valid
+VPN authentication failure #1,Cannot connect to the VPN gateway (case 1),network,Checked account status,Re-imported the current VPN profile,valid
+MFA prompt not received #9,No MFA push notification on phone (case 9),account,Checked account status,Re-registered the authenticator app,valid
+Printer offline #96,Floor printer shows offline (case 96),hardware,Checked account status,Restarted the print spooler and re-added the printer,valid
+Printer offline #118,Floor printer shows offline (case 118),hardware,Checked account status,Restarted the print spooler and re-added the printer,valid
+MFA prompt not received #146,No MFA push notification on phone (case 146),account,Checked account status,Re-registered the authenticator app,valid
+Shared drive access denied #58,Access denied on the team folder (case 58),access,Checked account status,Added the user to the folder security group,valid
+VPN authentication failure #38,Cannot connect to the VPN gateway (case 38),network,Checked account status,Re-imported the current VPN profile,valid
+Shared drive access denied #82,Access denied on the team folder (case 82),access,Checked account status,Added the user to the folder security group,valid
+VPN authentication failure #85,Cannot connect to the VPN gateway (case 85),network,Checked account status,Re-imported the current VPN profile,valid
+MFA prompt not received #16,No MFA push notification on phone (case 16),account,Checked account status,Re-registered the authenticator app,valid
+Shared drive access denied #50,Access denied on the team folder (case 50),access,Checked account status,Added the user to the folder security group,valid
+Printer offline #10017,,hardware,Checked account status,Restarted the print spooler and re-added the printer,missing
+VPN authentication failure #61,Cannot connect to the VPN gateway (case 61),network,Checked account status,Re-imported the current VPN profile,valid
+Shared drive access denied #132,Access denied on the team folder (case 132),access,Checked account status,Added the user to the folder security group,valid
+Shared drive access denied #52,Access denied on the team folder (case 52),access,Checked account status,Added the user to the folder security group,valid
+Outlook password prompts #66,Outlook asks for credentials repeatedly (case 66),email,Checked account status,Cleared cached credentials and signed in again,valid
+,Cannot connect to the VPN gateway (case 10003),network,Checked account status,Re-imported the current VPN profile,missing
+Printer offline #107,Floor printer shows offline (case 107),hardware,Checked account status,Restarted the print spooler and re-added the printer,valid
+VPN authentication failure #143,Cannot connect to the VPN gateway (case 143),network,Checked account status,Re-imported the current VPN profile,valid
+Printer offline #10,Floor printer shows offline (case 10),hardware,Checked account status,Restarted the print spooler and re-added the printer,valid
+Shared drive access denied #63,Access denied on the team folder (case 63),access,Checked account status,Added the user to the folder security group,valid
+Shared drive access denied #30,Access denied on the team folder (case 30),access,Checked account status,Added the user to the folder security group,valid
+Shared drive access denied #103,Access denied on the team folder (case 103),access,Checked account status,Added the user to the folder security group,valid
+,No MFA push notification on phone (case 10029),account,Checked account status,Re-registered the authenticator app,missing
+Outlook password prompts #141,Outlook asks for credentials repeatedly (case 141),email,Checked account status,Cleared cached credentials and signed in again,valid
+MFA prompt not received #17,No MFA push notification on phone (case 17),account,Checked account status,Re-registered the authenticator app,valid
+Printer offline #47,Floor printer shows offline (case 47),hardware,Checked account status,Restarted the print spooler and re-added the printer,valid
+Outlook password prompts #20,Outlook asks for credentials repeatedly (case 20),email,Checked account status,Cleared cached credentials and signed in again,valid
+MFA prompt not received #130,No MFA push notification on phone (case 130),account,Checked account status,Re-registered the authenticator app,valid
+Shared drive access denied #10002,   ,access,Checked account status,Added the user to the folder security group,missing
+Shared drive access denied #40,Access denied on the team folder (case 40),access,Checked account status,Added the user to the folder security group,valid
+Printer offline #135,Floor printer shows offline (case 135),hardware,Checked account status,Restarted the print spooler and re-added the printer,valid
+VPN authentication failure #128,Cannot connect to the VPN gateway (case 128),network,Checked account status,Re-imported the current VPN profile,valid
+Printer offline #122,Floor printer shows offline (case 122),hardware,Checked account status,Restarted the print spooler and re-added the printer,valid
+Shared drive access denied #149,Access denied on the team folder (case 149),access,Checked account status,Added the user to the folder security group,valid
+VPN authentication failure #12,Cannot connect to the VPN gateway (case 12),network,Checked account status,Re-imported the current VPN profile,valid
+MFA prompt not received #10007,   ,account,Checked account status,Re-registered the authenticator app,missing
+MFA prompt not received #80,No MFA push notification on phone (case 80),account,Checked account status,Re-registered the authenticator app,valid
+,Floor printer shows offline (case 10022),hardware,Checked account status,Restarted the print spooler and re-added the printer,missing
+VPN authentication failure #138,Cannot connect to the VPN gateway (case 138),network,Checked account status,Re-imported the current VPN profile,valid
+Outlook password prompts #148,Outlook asks for credentials repeatedly (case 148),email,Checked account status,Cleared cached credentials and signed in again,valid
+Outlook password prompts #14,Outlook asks for credentials repeatedly (case 14),email,Checked account status,Cleared cached credentials and signed in again,valid
+VPN authentication failure #55,Cannot connect to the VPN gateway (case 55),network,Checked account status,Re-imported the current VPN profile,valid
+Outlook password prompts #75,Outlook asks for credentials repeatedly (case 75),email,Checked account status,Cleared cached credentials and signed in again,valid
+VPN authentication failure #48,Cannot connect to the VPN gateway (case 48),network,Checked account status,Re-imported the current VPN profile,valid
+Shared drive access denied #39,Access denied on the team folder (case 39),access,Checked account status,Added the user to the folder security group,valid
+Printer offline #10026,Floor printer shows offline (case 10026),,Checked account status,Restarted the print spooler and re-added the printer,missing
+MFA prompt not received #142,No MFA push notification on phone (case 142),account,Checked account status,Re-registered the authenticator app,valid
+Shared drive access denied #108,Access denied on the team folder (case 108),access,Checked account status,Added the user to the folder security group,valid
+Outlook password prompts #73,Outlook asks for credentials repeatedly (case 73),email,Checked account status,Cleared cached credentials and signed in again,valid
+Outlook password prompts #116,Outlook asks for credentials repeatedly (case 116),email,Checked account status,Cleared cached credentials and signed in again,valid
+Shared drive access denied #67,Access denied on the team folder (case 67),access,Checked account status,Added the user to the folder security group,valid
+Outlook password prompts #99,Outlook asks for credentials repeatedly (case 99),email,Checked account status,Cleared cached credentials and signed in again,valid
+VPN authentication failure #0,Cannot connect to the VPN gateway (case 0),network,Checked account status,Re-imported the current VPN profile,valid
+Outlook password prompts #97,Outlook asks for credentials repeatedly (case 97),email,Checked account status,Cleared cached credentials and signed in again,valid
+,Floor printer shows offline (case 10028),hardware,Checked account status,Restarted the print spooler and re-added the printer,missing
+Outlook password prompts #15,Outlook asks for credentials repeatedly (case 15),email,Checked account status,Cleared cached credentials and signed in again,valid
+MFA prompt not received #102,No MFA push notification on phone (case 102),account,Checked account status,Re-registered the authenticator app,valid
+Outlook password prompts #54,Outlook asks for credentials repeatedly (case 54),email,Checked account status,Cleared cached credentials and signed in again,valid
+MFA prompt not received #123,No MFA push notification on phone (case 123),account,Checked account status,Re-registered the authenticator app,valid
+Printer offline #124,Floor printer shows offline (case 124),hardware,Checked account status,Restarted the print spooler and re-added the printer,valid
+MFA prompt not received #104,No MFA push notification on phone (case 104),account,Checked account status,Re-registered the authenticator app,valid
+Shared drive access denied #42,Access denied on the team folder (case 42),access,Checked account status,Added the user to the folder security group,valid
+Outlook password prompts #60,Outlook asks for credentials repeatedly (case 60),email,Checked account status,Cleared cached credentials and signed in again,valid
+VPN authentication failure #85,Cannot connect to the VPN gateway (case 85),network,Checked account status,Re-imported the current VPN profile,duplicate
+Printer offline #44,Floor printer shows offline (case 44),hardware,Checked account status,Restarted the print spooler and re-added the printer,duplicate
+Outlook password prompts #84,Outlook asks for credentials repeatedly (case 84),email,Checked account status,Cleared cached credentials and signed in again,duplicate
+Printer offline #24,Floor printer shows offline (case 24),hardware,Checked account status,Restarted the print spooler and re-added the printer,duplicate
+Shared drive access denied #68,Access denied on the team folder (case 68),access,Checked account status,Added the user to the folder security group,duplicate
+VPN authentication failure #55,Cannot connect to the VPN gateway (case 55),network,Checked account status,Re-imported the current VPN profile,duplicate
+Outlook password prompts #116,Outlook asks for credentials repeatedly (case 116),email,Checked account status,Cleared cached credentials and signed in again,duplicate
+Outlook password prompts #100,Outlook asks for credentials repeatedly (case 100),email,Checked account status,Cleared cached credentials and signed in again,duplicate
+VPN authentication failure #46,Cannot connect to the VPN gateway (case 46),network,Checked account status,Re-imported the current VPN profile,duplicate
+Printer offline #87,Floor printer shows offline (case 87),hardware,Checked account status,Restarted the print spooler and re-added the printer,duplicate
+MFA prompt not received #45,No MFA push notification on phone (case 45),account,Checked account status,Re-registered the authenticator app,duplicate
+Shared drive access denied #42,Access denied on the team folder (case 42),access,Checked account status,Added the user to the folder security group,duplicate
+MFA prompt not received #145,No MFA push notification on phone (case 145),account,Checked account status,Re-registered the authenticator app,duplicate
+VPN authentication failure #71,Cannot connect to the VPN gateway (case 71),network,Checked account status,Re-imported the current VPN profile,duplicate
+Printer offline #22,Floor printer shows offline (case 22),hardware,Checked account status,Restarted the print spooler and re-added the printer,duplicate
+Printer offline #10,Floor printer shows offline (case 10),hardware,Checked account status,Restarted the print spooler and re-added the printer,duplicate
+VPN authentication failure #27,Cannot connect to the VPN gateway (case 27),network,Checked account status,Re-imported the current VPN profile,duplicate
+Shared drive access denied #134,Access denied on the team folder (case 134),access,Checked account status,Added the user to the folder security group,duplicate
+MFA prompt not received #146,No MFA push notification on phone (case 146),account,Checked account status,Re-registered the authenticator app,duplicate
+MFA prompt not received #104,No MFA push notification on phone (case 104),account,Checked account status,Re-registered the authenticator app,duplicate

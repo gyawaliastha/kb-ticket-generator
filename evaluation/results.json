@@ -1,0 +1,177 @@
+{
+  "environment": {
+    "python": "3.14.6",
+    "os": "Windows-11-10.0.26200-SP0",
+    "processor": "Intel64 Family 6 Model 189 Stepping 1, GenuineIntel"
+  },
+  "M1_validation": {
+    "records": 200,
+    "expected_counts": {
+      "valid": 150,
+      "missing": 30,
+      "duplicate": 20
+    },
+    "accepted": 150,
+    "rejected": 50,
+    "correct": 200,
+    "accuracy_pct": 100.0
+  },
+  "M2_privacy": {
+    "sensitive_values": 15,
+    "masked": 11,
+    "recall_pct": 73.3,
+    "benign_tokens": 36,
+    "benign_altered": 2,
+    "false_positive_pct": 5.6,
+    "cases": [
+      {
+        "input": "User jane.doe@example.com cannot log in",
+        "output": "User [EMAIL] cannot log in",
+        "missed": [],
+        "benign_altered": []
+      },
+      {
+        "input": "Contact a.smith+it@corp.co.uk for access",
+        "output": "Contact [EMAIL] for access",
+        "missed": [],
+        "benign_altered": []
+      },
+      {
+        "input": "Gateway 10.20.30.40 refused the connection",
+        "output": "Gateway [IP_ADDRESS] refused the connection",
+        "missed": [],
+        "benign_altered": []
+      },
+      {
+        "input": "Ping 192.168.1.15 timed out",
+        "output": "Ping [IP_ADDRESS] timed out",
+        "missed": [],
+        "benign_altered": []
+      },
+      {
+        "input": "Call back on +1 (555) 123-4567 after lunch",
+        "output": "Call back on [PHONE] after lunch",
+        "missed": [],
+        "benign_altered": []
+      },
+      {
+        "input": "Mobile 555-987-6543 is the best number",
+        "output": "Mobile [PHONE] is the best number",
+        "missed": [],
+        "benign_altered": []
+      },
+      {
+        "input": "password: Winter2026! was shared in chat",
+        "output": "[SECRET] was shared in chat",
+        "missed": [],
+        "benign_altered": []
+      },
+      {
+        "input": "api_key=sk-test-123abc found in script",
+        "output": "[SECRET] found in script",
+        "missed": [],
+        "benign_altered": []
+      },
+      {
+        "input": "token: eyJhbGciOiJIUzI1NiJ9 expired",
+        "output": "[SECRET] expired",
+        "missed": [],
+        "benign_altered": []
+      },
+      {
+        "input": "Secret=Pa55w0rd reused on two systems",
+        "output": "[SECRET] reused on two systems",
+        "missed": [],
+        "benign_altered": []
+      },
+      {
+        "input": "User John Smith reported the issue",
+        "output": "User John Smith reported the issue",
+        "missed": [
+          "John Smith"
+        ],
+        "benign_altered": []
+      },
+      {
+        "input": "Laptop LT-HQ-0423 belongs to employee E104877",
+        "output": "Laptop LT-HQ-0423 belongs to employee E104877",
+        "missed": [
+          "LT-HQ-0423",
+          "E104877"
+        ],
+        "benign_altered": []
+      },
+      {
+        "input": "Passphrase is blue-horse-staple",
+        "output": "Passphrase is blue-horse-staple",
+        "missed": [
+          "blue-horse-staple"
+        ],
+        "benign_altered": []
+      },
+      {
+        "input": "Upgraded client to version 10.0.19045.1234",
+        "output": "Upgraded client to version [PHONE]",
+        "missed": [],
+        "benign_altered": [
+          "10.0.19045.1234"
+        ]
+      },
+      {
+        "input": "Issue started on 2026-12-14 at 09:30",
+        "output": "Issue started on [PHONE] at 09:30",
+        "missed": [],
+        "benign_altered": [
+          "2026-12-14"
+        ]
+      },
+      {
+        "input": "Ticket INC0012345 linked to change CHG0045678",
+        "output": "Ticket INC0012345 linked to change CHG0045678",
+        "missed": [],
+        "benign_altered": []
+      },
+      {
+        "input": "Error code 0x80070005 when saving",
+        "output": "Error code 0x80070005 when saving",
+        "missed": [],
+        "benign_altered": []
+      },
+      {
+        "input": "Disk is 512 GB with 120 GB free",
+        "output": "Disk is 512 GB with 120 GB free",
+        "missed": [],
+        "benign_altered": []
+      }
+    ]
+  },
+  "M3_M4_performance": [
+    {
+      "tickets": 100,
+      "median_s": 0.0023,
+      "min_s": 0.0022,
+      "max_s": 0.0026,
+      "ms_per_ticket": 0.023,
+      "tickets_per_s": 43912,
+      "peak_mem_mb": 0.2
+    },
+    {
+      "tickets": 1000,
+      "median_s": 0.0218,
+      "min_s": 0.0212,
+      "max_s": 0.0235,
+      "ms_per_ticket": 0.022,
+      "tickets_per_s": 45769,
+      "peak_mem_mb": 1.5
+    },
+    {
+      "tickets": 10000,
+      "median_s": 0.2259,
+      "min_s": 0.2192,
+      "max_s": 0.2709,
+      "ms_per_ticket": 0.023,
+      "tickets_per_s": 44263,
+      "peak_mem_mb": 15.29
+    }
+  ]
+}
