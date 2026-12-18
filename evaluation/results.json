@@ -148,29 +148,29 @@
   "M3_M4_performance": [
     {
       "tickets": 100,
-      "median_s": 0.0023,
-      "min_s": 0.0022,
-      "max_s": 0.0026,
-      "ms_per_ticket": 0.023,
-      "tickets_per_s": 43912,
+      "median_s": 0.0027,
+      "min_s": 0.0026,
+      "max_s": 0.0036,
+      "ms_per_ticket": 0.027,
+      "tickets_per_s": 36401,
       "peak_mem_mb": 0.2
     },
     {
       "tickets": 1000,
-      "median_s": 0.0218,
-      "min_s": 0.0212,
-      "max_s": 0.0235,
-      "ms_per_ticket": 0.022,
-      "tickets_per_s": 45769,
+      "median_s": 0.0281,
+      "min_s": 0.0249,
+      "max_s": 0.0316,
+      "ms_per_ticket": 0.028,
+      "tickets_per_s": 35609,
       "peak_mem_mb": 1.5
     },
     {
       "tickets": 10000,
-      "median_s": 0.2259,
-      "min_s": 0.2192,
-      "max_s": 0.2709,
-      "ms_per_ticket": 0.023,
-      "tickets_per_s": 44263,
+      "median_s": 0.3025,
+      "min_s": 0.2704,
+      "max_s": 0.4877,
+      "ms_per_ticket": 0.03,
+      "tickets_per_s": 33060,
       "peak_mem_mb": 15.29
     }
   ]
