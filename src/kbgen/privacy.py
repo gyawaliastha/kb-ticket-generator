@@ -5,7 +5,9 @@ import hashlib
 PATTERNS = [
     (re.compile(r"[\w.+-]+@[\w-]+\.[\w.-]+"), "[EMAIL]"),
     (re.compile(r"\b(?:\d{1,3}\.){3}\d{1,3}\b"), "[IP_ADDRESS]"),
-    (re.compile(r"\+?\d[\d\s().-]{8,}\d"), "[PHONE]"),
+    # North American style numbers: optional country code, 3-3-4 digit groups.
+    # Requiring this shape stops dates (2026-12-14) and versions (10.0.19045.1234) matching (B1).
+    (re.compile(r"(?<![\w.])(?:\+\d{1,3}[\s.-]?)?(?:\(\d{3}\)|\d{3})[\s.-]?\d{3}[\s.-]\d{4}(?![\w.])"), "[PHONE]"),
     (re.compile(r"(?i)\b(?:password|passwd|pwd|token|api[_-]?key|secret)\s*[:=]\s*\S+"), "[SECRET]"),
 ]
 

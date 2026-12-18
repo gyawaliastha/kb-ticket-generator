@@ -11,7 +11,8 @@ def load_tickets(path):
     """Load tickets from a CSV or JSON file and return a list of dicts."""
     path = Path(path)
     if path.suffix.lower() == ".csv":
-        with path.open(newline="", encoding="utf-8") as f:
+        # utf-8-sig also reads files saved by Excel, which start with a byte-order mark (B4).
+        with path.open(newline="", encoding="utf-8-sig") as f:
             return list(csv.DictReader(f))
     if path.suffix.lower() == ".json":
         with path.open(encoding="utf-8") as f:

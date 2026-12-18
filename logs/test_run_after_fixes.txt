@@ -1,0 +1,48 @@
+============================= test session starts =============================
+platform win32 -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\agyawali\AppData\Local\Python\pythoncore-3.14-64\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\agyawali\OneDrive - Hilton\Desktop\Capstone\kb-ticket-generator\kb-ticket-generator
+configfile: pytest.ini
+testpaths: tests
+plugins: cov-7.1.0
+collecting ... collected 34 items
+
+tests/test_acceptance.py::test_fr1_fr2_invalid_ticket_reported_and_valid_ones_kept PASSED [  2%]
+tests/test_acceptance.py::test_fr3_no_raw_identifiers_reach_the_prompt PASSED [  5%]
+tests/test_acceptance.py::test_fr3_dates_and_version_numbers_are_not_masked PASSED [  8%]
+tests/test_acceptance.py::test_fr5_prompt_requests_all_eight_kcs_sections PASSED [ 11%]
+tests/test_acceptance.py::test_fr6_missing_information_is_marked_not_documented PASSED [ 14%]
+tests/test_acceptance.py::test_fr7_no_result_is_ever_approved_automatically PASSED [ 17%]
+tests/test_acceptance.py::test_security_ticket_text_stays_inside_data_markers PASSED [ 20%]
+tests/test_acceptance.py::test_known_limitation_personal_names_are_masked XFAIL [ 23%]
+tests/test_acceptance.py::test_known_limitation_asset_tags_are_masked XFAIL [ 26%]
+tests/test_generate.py::test_prompt_marks_missing_fields_and_includes_reference PASSED [ 29%]
+tests/test_generate.py::test_check_draft_detects_missing_sections PASSED [ 32%]
+tests/test_generate.py::test_complete_draft_has_no_missing_sections PASSED [ 35%]
+tests/test_generate.py::test_call_model_requires_api_key PASSED          [ 38%]
+tests/test_generate.py::test_check_draft_flags_not_documented_gaps PASSED [ 41%]
+tests/test_ingest.py::test_valid_ticket_passes PASSED                    [ 44%]
+tests/test_ingest.py::test_missing_resolution_is_rejected PASSED         [ 47%]
+tests/test_ingest.py::test_duplicates_are_flagged PASSED                 [ 50%]
+tests/test_integration.py::test_json_list_flows_through_all_modules PASSED [ 52%]
+tests/test_integration.py::test_single_json_object_is_accepted PASSED    [ 55%]
+tests/test_integration.py::test_unsupported_file_type_is_refused PASSED  [ 58%]
+tests/test_integration.py::test_pipeline_counts_valid_missing_and_duplicate PASSED [ 61%]
+tests/test_pipeline.py::test_pipeline_rejects_incomplete_and_masks_pii PASSED [ 64%]
+tests/test_pipeline.py::test_main_returns_usage_error_without_file PASSED [ 67%]
+tests/test_pipeline.py::test_main_reports_missing_and_unsupported_files PASSED [ 70%]
+tests/test_pipeline.py::test_main_prints_one_line_per_draft PASSED       [ 73%]
+tests/test_privacy.py::test_email_and_ip_masked PASSED                   [ 76%]
+tests/test_privacy.py::test_secret_masked PASSED                         [ 79%]
+tests/test_privacy.py::test_reference_id_added_and_stable PASSED         [ 82%]
+tests/test_system.py::test_cli_processes_sample_file PASSED              [ 85%]
+tests/test_system.py::test_cli_reports_missing_file_without_crashing PASSED [ 88%]
+tests/test_system.py::test_cli_shows_usage_when_no_file_given PASSED     [ 91%]
+tests/test_system.py::test_excel_csv_with_byte_order_mark_is_read PASSED [ 94%]
+tests/test_system.py::test_ten_thousand_tickets_within_two_seconds PASSED [ 97%]
+tests/test_system.py::test_repeated_runs_give_identical_reference_ids PASSED [100%]
+
+=========================== short test summary info ===========================
+XFAIL tests/test_acceptance.py::test_known_limitation_personal_names_are_masked - Known limitation L1: personal names have no fixed format
+XFAIL tests/test_acceptance.py::test_known_limitation_asset_tags_are_masked - Known limitation L2: asset tags need organization rules
+======================== 32 passed, 2 xfailed in 0.73s ========================
