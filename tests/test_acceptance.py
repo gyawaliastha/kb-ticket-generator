@@ -1,4 +1,4 @@
-"""Acceptance tests: each functional requirement checked against its acceptance criterion.
+"""Acceptance tests: each implemented requirement checked against its acceptance criterion.
 
 Known limitations are marked xfail so they stay visible in every test run until fixed.
 """

@@ -44,7 +44,7 @@ PYTHONPATH=src python -m kbgen.pipeline data/sample/tickets.csv
 | `test_ingest.py`, `test_privacy.py`, `test_generate.py`, `test_pipeline.py` | Unit | Each module on its own |
 | `test_integration.py` | Integration | Modules passing data to each other (CSV and JSON) |
 | `test_system.py` | System | The command-line application end to end, errors, load, repeatability |
-| `test_acceptance.py` | Acceptance | Each functional requirement (FR1-FR7) and known limitations (xfail) |
+| `test_acceptance.py` | Acceptance | Implemented parts of FR1-FR7 and known limitations (xfail) |
 
 ## Reporting problems
 Open a GitHub issue labelled `bug`, `enhancement`, or `security`. Fixes go on a `fix-*` branch with a test that reproduces the problem, and every release is recorded in `CHANGELOG.md`.
