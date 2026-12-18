@@ -17,6 +17,24 @@ def run(path):
     return results
 
 
-if __name__ == "__main__":
-    for item in run(sys.argv[1]):
+def main(argv=None):
+    """Command-line entry point with clear messages instead of tracebacks (B2, B3)."""
+    argv = sys.argv[1:] if argv is None else argv
+    if len(argv) != 1:
+        print("Usage: python -m kbgen.pipeline <tickets.csv|tickets.json>", file=sys.stderr)
+        return 2
+    try:
+        results = run(argv[0])
+    except FileNotFoundError:
+        print(f"Error: File not found: {argv[0]}", file=sys.stderr)
+        return 1
+    except ValueError as exc:
+        print(f"Error: {exc}", file=sys.stderr)
+        return 1
+    for item in results:
         print(item["reference_id"], item["status"])
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

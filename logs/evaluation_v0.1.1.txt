@@ -1,0 +1,13 @@
+Environment: Python 3.14.6 on Windows-11-10.0.26200-SP0
+
+M1 Validation accuracy: 200/200 = 100.0%  (expected {'valid': 150, 'missing': 30, 'duplicate': 20}; accepted 150, rejected 50)
+M2 Masking recall: 11/15 = 73.3%   false positives: 0/36 = 0.0%
+   - 'User John Smith reported the issue' -> missed ['John Smith'] altered []
+   - 'Laptop LT-HQ-0423 belongs to employee E104877' -> missed ['LT-HQ-0423', 'E104877'] altered []
+   - 'Passphrase is blue-horse-staple' -> missed ['blue-horse-staple'] altered []
+
+M3/M4 Performance (median of 5 runs)
+ tickets  median s  ms/ticket  tickets/s  peak MB
+     100    0.0028      0.028      35983      0.2
+    1000    0.0347      0.035      28852      1.5
+   10000    0.3835      0.038      26073    15.29

@@ -21,8 +21,8 @@
     "masked": 11,
     "recall_pct": 73.3,
     "benign_tokens": 36,
-    "benign_altered": 2,
-    "false_positive_pct": 5.6,
+    "benign_altered": 0,
+    "false_positive_pct": 0.0,
     "cases": [
       {
         "input": "User jane.doe@example.com cannot log in",
@@ -111,19 +111,15 @@
       },
       {
         "input": "Upgraded client to version 10.0.19045.1234",
-        "output": "Upgraded client to version [PHONE]",
+        "output": "Upgraded client to version 10.0.19045.1234",
         "missed": [],
-        "benign_altered": [
-          "10.0.19045.1234"
-        ]
+        "benign_altered": []
       },
       {
         "input": "Issue started on 2026-12-14 at 09:30",
-        "output": "Issue started on [PHONE] at 09:30",
+        "output": "Issue started on 2026-12-14 at 09:30",
         "missed": [],
-        "benign_altered": [
-          "2026-12-14"
-        ]
+        "benign_altered": []
       },
       {
         "input": "Ticket INC0012345 linked to change CHG0045678",
@@ -148,29 +144,29 @@
   "M3_M4_performance": [
     {
       "tickets": 100,
-      "median_s": 0.0027,
-      "min_s": 0.0026,
-      "max_s": 0.0036,
-      "ms_per_ticket": 0.027,
-      "tickets_per_s": 36401,
+      "median_s": 0.0028,
+      "min_s": 0.0025,
+      "max_s": 0.0037,
+      "ms_per_ticket": 0.028,
+      "tickets_per_s": 35983,
       "peak_mem_mb": 0.2
     },
     {
       "tickets": 1000,
-      "median_s": 0.0281,
-      "min_s": 0.0249,
-      "max_s": 0.0316,
-      "ms_per_ticket": 0.028,
-      "tickets_per_s": 35609,
+      "median_s": 0.0347,
+      "min_s": 0.0304,
+      "max_s": 0.0394,
+      "ms_per_ticket": 0.035,
+      "tickets_per_s": 28852,
       "peak_mem_mb": 1.5
     },
     {
       "tickets": 10000,
-      "median_s": 0.3025,
-      "min_s": 0.2704,
-      "max_s": 0.4877,
-      "ms_per_ticket": 0.03,
-      "tickets_per_s": 33060,
+      "median_s": 0.3835,
+      "min_s": 0.3279,
+      "max_s": 0.4989,
+      "ms_per_ticket": 0.038,
+      "tickets_per_s": 26073,
       "peak_mem_mb": 15.29
     }
   ]
