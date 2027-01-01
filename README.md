@@ -46,6 +46,12 @@ PYTHONPATH=src python -m kbgen.pipeline data/sample/tickets.csv
 | `test_system.py` | System | The command-line application end to end, errors, load, repeatability |
 | `test_acceptance.py` | Acceptance | Implemented parts of FR1-FR7 and known limitations (xfail) |
 
+## Known limitations
+- Personal names are not masked (L1).
+- Organization-specific identifiers, such as asset tags, are not masked (L2).
+- The live AI model is not connected yet. `call_model` is a placeholder, so the pipeline prepares prompts but does not generate articles.
+- The reviewer approval step (FR7) is only partly implemented: outputs stay in draft status, but there is no review interface.
+
 ## Reporting problems
 Open a GitHub issue labelled `bug`, `enhancement`, or `security`. Fixes go on a `fix-*` branch with a test that reproduces the problem, and every release is recorded in `CHANGELOG.md`.
 
